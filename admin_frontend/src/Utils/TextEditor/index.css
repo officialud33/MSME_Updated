@@ -1,0 +1,4 @@
+.custom-quill .ql-container .ql-editor p img {
+    max-height: -webkit-fill-available !important;
+    max-width: -webkit-fill-available !important;
+}
